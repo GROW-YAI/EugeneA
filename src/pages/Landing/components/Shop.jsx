@@ -29,7 +29,7 @@ const Shop = () => {
     {
       id: 3,
       image: cucumbers,
-      name: "cucumbers",
+      name: "Cucumbers",
       price: "$1.79/lb",
       description:
         "Freshly harvested cucumbers, packed with nutrients and flavor.",
@@ -44,28 +44,28 @@ const Shop = () => {
     {
       id: 5,
       image: eggplant,
-      name: "Juicy Oranges",
+      name: "Eggplant",
       price: "$2.49/lb",
-      description: "Sweet and tangy oranges, bursting with vitamin C.",
+      description: "Fresh eggplants, perfect for grilling or stews.",
     },
     {
       id: 6,
       image: tangerine,
-      name: "Juicy tangerines",
+      name: "Juicy Tangerines",
       price: "$2.49/lb",
-      description: "Sweet and tangy oranges, bursting with vitamin C.",
+      description: "Sweet and tangy tangerines, full of flavor.",
     },
     {
       id: 7,
       image: okra,
-      name: "Fresh okra",
+      name: "Fresh Okra",
       price: "$2.49/lb",
-      description: "Sweet and tangy oranges, bursting with vitamin C.",
+      description: "Crisp, fresh okra — great for soups and stews.",
     },
     {
       id: 8,
       image: pineapple,
-      name: "Juicy pineapples",
+      name: "Juicy Pineapples",
       price: "$2.49/lb",
       description: "Sweet pineapples, bursting with vitamin C.",
     },
@@ -95,6 +95,8 @@ const Shop = () => {
                 src={product.image}
                 alt={product.name}
                 className="w-full h-48 object-cover"
+                loading="lazy"      
+                decoding="async"    
               />
               <div className="p-4">
                 <h3 className="text-xl font-bold mb-2 text-[#EABC5E]">

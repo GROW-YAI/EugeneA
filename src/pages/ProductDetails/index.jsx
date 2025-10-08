@@ -5,7 +5,7 @@ import products from "../../components/Products";
 const ProductDetails = () => {
   const { id } = useParams();
 
-  const product = products.find((p) => p.id === parseInt(id));
+  const product = products.find(p => p.id.toString() === id);
 
   if (!product) {
     return (
@@ -58,7 +58,7 @@ const ProductDetails = () => {
               </p>
             </div>
 
-            {/* Quantity and Add to Cart */}
+            {/* Quantity and Add to Cart
             <div className="flex items-center space-x-4">
               <input
                 type="number"
@@ -73,7 +73,7 @@ const ProductDetails = () => {
               >
                 Add to Cart
               </Link>
-            </div>
+            </div> */}
 
             {/* Back to Products Link */}
             <div className="mt-6">

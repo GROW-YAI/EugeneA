@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { User, ShoppingBag, Menu, X } from "lucide-react";
+import { User, Menu, X } from "lucide-react";
 import { logo } from "../assets";
 import { useNavigate } from "react-router-dom";
 
@@ -68,12 +68,12 @@ const Navbar = () => {
         >
           <User className="h-6 w-6" />
         </button>
-        <button
+        {/* <button
           onClick={() => handleNavigation("/cart")}
           className="text-[#244521]"
         >
           <ShoppingBag className="h-6 w-6" />
-        </button>
+        </button> */}
       </div>
 
       {/* Mobile Hamburger Menu */}
@@ -113,12 +113,12 @@ const Navbar = () => {
               >
                 <User className="h-6 w-6" />
               </button>
-              <button
+              {/* <button
                 onClick={() => handleNavigation("/cart")}
                 className="text-[#244521]"
               >
                 <ShoppingBag className="h-6 w-6" />
-              </button>
+              </button> */}
             </div>
           </div>
         </div>
