@@ -51,30 +51,13 @@ const Footer = () => {
 
           {/* Account Links & Social Media */}
           <div>
-            <h4 className="text-lg font-bold mb-4 text-[#EABC5E]">Account</h4>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link to="/auth" className="hover:text-gray-400">
-                  Login
-                </Link>
-              </li>
-              <li>
-                <Link to="/cart" className="hover:text-gray-400">
-                  Cart
-                </Link>
-              </li>
-              <li>
-                <Link to="/register" className="hover:text-gray-400">
-                  Register
-                </Link>
-              </li>
-            </ul>
+      
 
             <div className="mt-6">
               <h4 className="text-lg font-bold mb-4 text-[#EABC5E]">Follow Us</h4>
               <div className="flex space-x-4">
                 <a
-                  href="https://www.instagram.com/guadzefie/"
+                  href="https://www.instagram.com/guadzefie?igsh=MXh1bHE3bmg3bmo3NQ=="
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-400 hover:text-gray-100 transition-colors"

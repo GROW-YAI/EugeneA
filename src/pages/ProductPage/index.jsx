@@ -2,15 +2,9 @@ import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import products from '../../components/Products';
 
-
 const ProductPage = () => {
   const [searchTerm, setSearchTerm] = useState('');
-  
-  const [priceFilter, setPriceFilter] = useState({ 
-    min: 0, 
-    max: Infinity // Start with no upper limit
-  });
-  
+  const [priceFilter, setPriceFilter] = useState({ min: 0, max: Infinity });
   const [categoryFilter, setCategoryFilter] = useState('All');
 
   // Memoized filtered products
@@ -56,17 +50,17 @@ const ProductPage = () => {
               onChange={(e) => setPriceFilter(prev => ({ 
                 ...prev, 
                 min: parseFloat(e.target.value) || 0 
-              }))}
+              }))} 
               className="w-20 p-2 border rounded"
             />
             <input 
               type="number" 
               placeholder="Max" 
-              value={priceFilter.max === Infinity ? '' : priceFilter.max} // Display blank for Infinity
+              value={priceFilter.max === Infinity ? '' : priceFilter.max}
               onChange={(e) => setPriceFilter(prev => ({ 
                 ...prev, 
-                max: parseFloat(e.target.value) || Infinity // Set to Infinity if blank
-              }))}
+                max: parseFloat(e.target.value) || Infinity 
+              }))} 
               className="w-20 p-2 border rounded"
             />
           </div>
@@ -96,6 +90,8 @@ const ProductPage = () => {
                 src={product.image}
                 alt={product.name}
                 className="w-full h-48 object-cover"
+                loading="lazy"     
+                decoding="async"    
               />
               <div className="p-4">
                 <h3 className="text-xl font-bold mb-2 text-[#EABC5E]">
