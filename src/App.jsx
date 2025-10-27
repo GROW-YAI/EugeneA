@@ -3,7 +3,7 @@ import RootLayout from "./layouts/RootLayout";
 import Landing from "./pages/Landing";
 import TrackOrder from "./pages/TrackOrder";
 import ProductPage from "./pages/ProductPage";
-import Auth from "./pages/Auth";
+// import Auth from "./pages/Auth";
 import FarmerDashboard from "./pages/FarmerDashboard";
 import About from "./pages/About";
 import ProductDetails from "./pages/ProductDetails";
@@ -25,7 +25,7 @@ const App = () => {
           {/* 👇 Fix blank page on /product-details */}
           <Route path="product-details" element={<Navigate to="/products" replace />} />
 
-          <Route path="auth" element={<Auth />} />
+          {/* <Route path="auth" element={<Auth />} /> */}
           <Route path="payment" element={<Payment />} />
           <Route path="confirmation" element={<Confirmation />} />
 
