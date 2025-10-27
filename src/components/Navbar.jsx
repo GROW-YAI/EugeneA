@@ -62,12 +62,12 @@ const Navbar = () => {
 
       {/* Icons */}
       <div className="hidden md:flex items-center space-x-4">
-        <button
+        {/* <button
           onClick={() => handleNavigation("/auth")}
           className="text-[#244521]"
         >
           <User className="h-6 w-6" />
-        </button>
+        </button> */}
         {/* <button
           onClick={() => handleNavigation("/cart")}
           className="text-[#244521]"
@@ -107,12 +107,12 @@ const Navbar = () => {
 
             {/* Icons for Mobile */}
             <div className="flex items-center space-x-4 pt-2 border-t">
-              <button
+              {/* <button
                 onClick={() => handleNavigation("/auth")}
                 className="text-[#244521]"
               >
                 <User className="h-6 w-6" />
-              </button>
+              </button> */}
               {/* <button
                 onClick={() => handleNavigation("/cart")}
                 className="text-[#244521]"
