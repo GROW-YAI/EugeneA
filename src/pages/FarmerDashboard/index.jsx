@@ -121,8 +121,8 @@ const FarmerDashboard = () => {
   };
 
   return (
-    <div className="bg-green-50 min-h-screen p-6">
-      <div className="max-w-6xl mx-auto mt-20 grid md:grid-cols-3 gap-6">
+    <div className="bg-green-50 min-h-screen p-4 md:p-6">
+      <div className="max-w-6xl mx-auto mt-16 md:mt-20 grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
         {/* Farm Profile Card */}
         <div className="bg-white shadow-lg rounded-xl p-6 border border-green-100 md:col-span-1">
           <div className="relative mx-auto w-32 h-32 mb-4">
@@ -337,8 +337,8 @@ const FarmerDashboard = () => {
 
       {/* Add Produce Modal */}
       {isAddProduceModal && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-          <div className="bg-white rounded-xl p-6 w-96 shadow-xl">
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 px-4">
+          <div className="bg-white rounded-xl p-4 sm:p-6 w-full max-w-sm shadow-xl">
             <h2 className="text-xl font-bold mb-4 text-green-700">Add New Produce</h2>
             <form onSubmit={handleAddProduce} className="space-y-4">
               <div>

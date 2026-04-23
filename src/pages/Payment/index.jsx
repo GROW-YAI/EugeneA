@@ -1,8 +1,8 @@
-//
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 const PaymentPage = () => {
+  const navigate = useNavigate();
   const [phoneNumber, setPhoneNumber] = useState("");
   const [network, setNetwork] = useState("");
   const [amount, setAmount] = useState(0);
@@ -20,12 +20,8 @@ const PaymentPage = () => {
 
     // Mock Payment Request (In a real app, send this data to your backend)
     setTimeout(() => {
-      alert(
-        `Payment of GHS ${amount.toFixed(
-          2
-        )} has been successfully made via ${network} for ${phoneNumber}.`
-      );
       setLoading(false);
+      navigate("/confirmation");
     }, 2000);
   };
 
@@ -101,16 +97,15 @@ const PaymentPage = () => {
           </div>
 
           {/* Submit Button */}
-          <Link to={loading ? "#" : "/confirmation"} className="w-full">
-            <button
-              className={`w-full py-2 mt-2 rounded-lg text-white font-bold ${
-                loading ? "bg-gray-400" : "bg-green-600 hover:bg-green-700"
-              } transition duration-300`}
-              disabled={loading}
-            >
-              {loading ? "Processing..." : "Pay Now"}
-            </button>
-          </Link>
+          <button
+            type="submit"
+            className={`w-full py-2 mt-2 rounded-lg text-white font-bold ${
+              loading ? "bg-gray-400" : "bg-green-600 hover:bg-green-700"
+            } transition duration-300`}
+            disabled={loading}
+          >
+            {loading ? "Processing..." : "Pay Now"}
+          </button>
         </form>
       </div>
     </div>

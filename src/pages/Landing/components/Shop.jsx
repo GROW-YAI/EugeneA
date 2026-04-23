@@ -75,13 +75,14 @@ const Shop = () => {
     <div className="bg-gray-100 py-16">
       <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading Section */}
-        <div className="flex justify-between items-center mb-8">
-          <h2 className="text-4xl font-bold text-gray-800">Our Products</h2>
-          <button className="bg-[#234522] text-white py-3 px-6 rounded-full flex items-center hover:bg-[#C2B931] transition duration-300">
-            <Link to="/products" className="w-full h-full">
-              Go To Shop
-            </Link>
-          </button>
+        <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
+          <h2 className="text-3xl sm:text-4xl font-bold text-gray-800">Our Products</h2>
+          <Link
+            to="/products"
+            className="bg-[#234522] text-white py-3 px-6 rounded-full flex items-center hover:bg-[#C2B931] transition duration-300 text-center"
+          >
+            Go To Shop
+          </Link>
         </div>
 
         {/* Products Grid */}
@@ -104,11 +105,12 @@ const Shop = () => {
                 </h3>
                 <p className="text-gray-600 mb-4">{product.price}</p>
                 <p className="text-gray-500 mb-4">{product.description}</p>
-                <button className="bg-[#244521] hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full flex items-center">
-                  <Link to="/product-details" className="w-full h-full">
-                    See More
-                  </Link>
-                </button>
+                <Link
+                  to={`/product-details/${product.id}`}
+                  className="bg-[#244521] hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full inline-block text-center"
+                >
+                  See More
+                </Link>
               </div>
             </div>
           ))}
