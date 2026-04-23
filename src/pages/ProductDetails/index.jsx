@@ -16,20 +16,20 @@ const ProductDetails = () => {
   }
 
   return (
-    <div className="bg-gray-100 min-h-screen py-16">
-      <div className="max-w-screen-xl mx-auto mt-7 px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 gap-8">
+    <div className="bg-gray-100 min-h-screen py-8 md:py-16">
+      <div className="max-w-screen-xl mx-auto mt-4 md:mt-7 px-4 sm:px-6 lg:px-8">
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
           {/* Product Image */}
           <div>
             <img
               src={product.image}
               alt={product.name}
-              className="w-full h-96 object-cover rounded-lg shadow-lg"
+              className="w-full h-64 sm:h-80 md:h-96 object-cover rounded-lg shadow-lg"
             />
           </div>
 
           {/* Product Details */}
-          <div className="bg-white p-8 rounded-lg shadow-md">
+          <div className="bg-white p-4 sm:p-6 md:p-8 rounded-lg shadow-md">
             <h1 className="text-4xl font-bold text-[#EABC5E] mb-4">
               {product.name}
             </h1>

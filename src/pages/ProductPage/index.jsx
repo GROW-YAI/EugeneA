@@ -30,19 +30,19 @@ const ProductPage = () => {
         <h1 className="text-4xl font-bold text-gray-800 mb-8">Our Products</h1>
         
         {/* Search and Filter Section */}
-        <div className="mb-8 flex flex-wrap gap-4">
+        <div className="mb-8 flex flex-col sm:flex-row flex-wrap gap-4">
           {/* Search Input */}
           <input 
             type="text" 
             placeholder="Search products..." 
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full md:w-1/3 p-2 border rounded"
+            className="w-full sm:w-auto sm:flex-1 md:w-1/3 p-2 border rounded"
           />
 
           {/* Price Range Filter */}
-          <div className="flex items-center gap-2">
-            <label>Price Range:</label>
+          <div className="flex items-center gap-2 flex-wrap">
+            <label className="text-sm text-gray-600 whitespace-nowrap">Price Range:</label>
             <input 
               type="number" 
               placeholder="Min" 
@@ -53,6 +53,7 @@ const ProductPage = () => {
               }))} 
               className="w-20 p-2 border rounded"
             />
+            <span className="text-gray-400">-</span>
             <input 
               type="number" 
               placeholder="Max" 
@@ -69,7 +70,7 @@ const ProductPage = () => {
           <select 
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
-            className="p-2 border rounded"
+            className="p-2 border rounded w-full sm:w-auto"
           >
             {categories.map(category => (
               <option key={category} value={category}>

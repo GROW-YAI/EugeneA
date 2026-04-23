@@ -4,16 +4,23 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 
 const Hero = () => {
+  // Disable heavy animations on mobile for performance
+  const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
+
   return (
-    <div className="relative min-h-screen flex items-center justify-center">
+    <div className="relative min-h-[calc(100vh-72px)] flex items-center justify-center">
       {/* Background Image */}
       <motion.div
         className="absolute inset-0 z-0 overflow-hidden"
         initial={{ scale: 1 }}
-        animate={{
-          scale: [1, 1.05, 1],
-          rotate: [0, 2, -2, 0],
-        }}
+        animate={
+          isMobile
+            ? {}
+            : {
+                scale: [1, 1.05, 1],
+                rotate: [0, 2, -2, 0],
+              }
+        }
         transition={{
           duration: 5,
           repeat: Infinity,
@@ -24,7 +31,7 @@ const Hero = () => {
         <img
           src={produce}
           alt="Background"
-          loading="lazy"
+          loading="eager"
           className="absolute inset-0 w-full h-full object-cover"
         />
       </motion.div>
